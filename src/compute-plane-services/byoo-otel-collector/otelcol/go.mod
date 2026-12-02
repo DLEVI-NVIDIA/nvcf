@@ -584,4 +584,4 @@ replace golang.org/x/text => golang.org/x/text v0.44.0
 
 replace google.golang.org/grpc => google.golang.org/grpc v1.83.2
 
-replace github.com/klauspost/compress => github.com/klauspost/compress v1.20.4
+replace github.com/klauspost/compress => github.com/klauspost/compress v1.20.5
